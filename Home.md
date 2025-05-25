@@ -1,0 +1,1 @@
+[Welcome to the Spongebob Squigglepants wiki!](https://breezewiki.pussthecat.org/spongebob/wiki/SpongeBob_SquigglePants)
